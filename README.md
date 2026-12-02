@@ -187,3 +187,18 @@ https://wandb.ai/snoflwer-western-governors-university/nyc_airbnb
 
 GitHub Repository:
 https://github.com/snoflwer-ruby/Project-Build-an-ML-Pipeline-Starter
+
+## Initial Pipeline Failure with sample2.csv
+
+Version 1.0.0 of the pipeline was run using sample2.csv.
+The pipeline failed the test_proper_boundaries test
+because the data contained coordinates outside the
+expected NYC geographic boundaries.
+
+The basic cleaning script was updated to filter out
+invalid latitude and longitude values. The updated
+pipeline then ran successfully.
+
+### Evidence of Expected Failure
+
+![Initial pipeline failure](images/sample2-initial-failure.png)
